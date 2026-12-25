@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="nbg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05060C"/>
+      <stop offset="100%" stop-color="#0D0F21"/>
+    </linearGradient>
+    <radialGradient id="ng1" cx="0.76" cy="0.25" r="0.65">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ng2" cx="0.2" cy="0.78" r="0.62">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#nbg)"/>
+  <rect width="800" height="600" fill="url(#ng1)"/>
+  <rect width="800" height="600" fill="url(#ng2)"/>
+  <!-- tablet/mobile hybrid frame -->
+  <rect x="116" y="78" width="568" height="444" rx="28" fill="#0B0D18" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+  <rect x="134" y="96" width="532" height="408" rx="18" fill="#070911"/>
+  <!-- sidebar -->
+  <rect x="134" y="96" width="152" height="408" rx="18" fill="#0D1020"/>
+  <rect x="158" y="128" width="90" height="12" rx="6" fill="url(#nGrad)"/>
+  <rect x="158" y="168" width="104" height="34" rx="9" fill="#181D34"/>
+  <rect x="172" y="181" width="66" height="8" rx="4" fill="#F4F4F8" fill-opacity="0.82"/>
+  <rect x="172" y="226" width="76" height="8" rx="4" fill="#ffffff" fill-opacity="0.28"/>
+  <rect x="172" y="264" width="62" height="8" rx="4" fill="#ffffff" fill-opacity="0.22"/>
+  <rect x="172" y="302" width="84" height="8" rx="4" fill="#ffffff" fill-opacity="0.22"/>
+  <rect x="172" y="340" width="56" height="8" rx="4" fill="#ffffff" fill-opacity="0.22"/>
+  <!-- main notes & shotlist area -->
+  <rect x="314" y="128" width="210" height="16" rx="8" fill="#F4F4F8" fill-opacity="0.88"/>
+  <rect x="576" y="124" width="64" height="24" rx="12" fill="url(#nGrad)"/>
+  <!-- storyboard cards -->
+  <rect x="314" y="172" width="156" height="114" rx="12" fill="#111527" stroke="#ffffff" stroke-opacity="0.1"/>
+  <rect x="328" y="186" width="128" height="60" rx="8" fill="#1B1F3A"/>
+  <path d="M328 232 L364 202 L396 226 L422 208 L456 236 V246 H328 Z" fill="#7C3AED" fill-opacity="0.45"/>
+  <rect x="328" y="258" width="90" height="8" rx="4" fill="#ffffff" fill-opacity="0.5"/>
+
+  <rect x="484" y="172" width="156" height="114" rx="12" fill="#111527" stroke="#ffffff" stroke-opacity="0.1"/>
+  <rect x="498" y="186" width="128" height="60" rx="8" fill="#16213A"/>
+  <circle cx="562" cy="216" r="18" fill="#2563EB" fill-opacity="0.55"/>
+  <rect x="498" y="258" width="102" height="8" rx="4" fill="#ffffff" fill-opacity="0.5"/>
+  <!-- script checklist rows -->
+  <rect x="314" y="308" width="326" height="48" rx="12" fill="#101424" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="334" y="324" width="16" height="16" rx="5" fill="url(#nGrad)"/>
+  <rect x="364" y="328" width="180" height="8" rx="4" fill="#ffffff" fill-opacity="0.6"/>
+
+  <rect x="314" y="368" width="326" height="48" rx="12" fill="#101424" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="334" y="384" width="16" height="16" rx="5" stroke="#8B5CF6" stroke-width="1.5"/>
+  <rect x="364" y="388" width="220" height="8" rx="4" fill="#ffffff" fill-opacity="0.38"/>
+
+  <rect x="314" y="428" width="326" height="48" rx="12" fill="#101424" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="334" y="444" width="16" height="16" rx="5" stroke="#3B82F6" stroke-width="1.5"/>
+  <rect x="364" y="448" width="150" height="8" rx="4" fill="#ffffff" fill-opacity="0.32"/>
+</svg>

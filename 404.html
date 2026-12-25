@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 — Page Not Found | Edvora</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#050507" />
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <!-- Embedded baseline styles so 404 still renders cleanly on nested GitHub Pages paths -->
+    <style>
+      :root { color-scheme: dark; }
+      html, body {
+        margin: 0;
+        min-height: 100%;
+        background: #050507;
+        color: #f4f4f8;
+        font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      }
+      .notfound-shell {
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 32px 20px;
+        position: relative;
+        overflow: hidden;
+      }
+      .notfound-glow {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background:
+          radial-gradient(600px circle at 25% 25%, rgba(124, 58, 237, 0.22), transparent 65%),
+          radial-gradient(560px circle at 78% 75%, rgba(37, 99, 235, 0.2), transparent 65%);
+      }
+      .notfound-card {
+        position: relative;
+        z-index: 1;
+        width: min(100%, 560px);
+        padding: 48px 36px;
+        border-radius: 24px;
+        text-align: center;
+        background: rgba(14, 15, 22, 0.78);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+      }
+      .notfound-brand {
+        display: inline-block;
+        font-family: "Bricolage Grotesque", system-ui, sans-serif;
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: #f4f4f8;
+        text-decoration: none;
+        letter-spacing: -0.02em;
+        margin-bottom: 24px;
+      }
+      .notfound-code {
+        font-family: "Bricolage Grotesque", system-ui, sans-serif;
+        font-size: clamp(4.5rem, 12vw, 7rem);
+        font-weight: 700;
+        line-height: 0.95;
+        letter-spacing: -0.04em;
+        margin: 0 0 16px;
+        background: linear-gradient(120deg, #a78bfa 0%, #60a5fa 55%, #3b82f6 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .notfound-title {
+        font-family: "Bricolage Grotesque", system-ui, sans-serif;
+        font-size: clamp(1.5rem, 3vw, 2rem);
+        font-weight: 600;
+        margin: 0 0 12px;
+        letter-spacing: -0.02em;
+      }
+      .notfound-desc {
+        margin: 0 auto 28px;
+        max-width: 40ch;
+        font-size: 0.98rem;
+        line-height: 1.65;
+        color: #a1a1b5;
+      }
+      .notfound-actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+      .nf-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 22px;
+        border-radius: 12px;
+        font-size: 0.92rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: transform 0.18s ease, opacity 0.18s ease, border-color 0.18s ease;
+      }
+      .nf-btn:hover { transform: translateY(-2px); }
+      .nf-btn-primary {
+        color: #ffffff;
+        background: linear-gradient(120deg, #7c3aed 0%, #2563eb 100%);
+      }
+      .nf-btn-secondary {
+        color: #f4f4f8;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+      }
+      .nf-btn-secondary:hover { border-color: rgba(139, 92, 246, 0.55); }
+    </style>
+  </head>
+  <body>
+    <div class="notfound-glow" aria-hidden="true"></div>
+
+    <main class="notfound-shell">
+      <div class="notfound-card">
+        <a href="./index.html" class="notfound-brand">Edvora</a>
+        <p class="notfound-code">404</p>
+        <h1 class="notfound-title">This frame is missing.</h1>
+        <p class="notfound-desc">
+          The page you tried to open does not exist or may have been moved.
+          Head back to the portfolio to explore Edvora's latest work.
+        </p>
+
+        <div class="notfound-actions">
+          <a href="./index.html" class="nf-btn nf-btn-primary" id="homeLink">Back to Home</a>
+          <a href="./index.html#projects" class="nf-btn nf-btn-secondary" id="projectsLink">View Projects</a>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      // Adjust relative links automatically if opened on a nested GitHub Pages URL
+      (function () {
+        var pathParts = window.location.pathname.split("/").filter(Boolean);
+        var hostIsGithubPages = window.location.hostname.endsWith("github.io");
+        var baseDepth = hostIsGithubPages ? 1 : 0;
+        if (pathParts.length > baseDepth + 1) {
+          var prefix = "";
+          for (var i = baseDepth + 1; i < pathParts.length; i++) {
+            prefix += "../";
+          }
+          var homeLink = document.getElementById("homeLink");
+          var projectsLink = document.getElementById("projectsLink");
+          if (homeLink) homeLink.setAttribute("href", prefix + "index.html");
+          if (projectsLink) projectsLink.setAttribute("href", prefix + "index.html#projects");
+        }
+      })();
+    </script>
+  </body>
+</html>

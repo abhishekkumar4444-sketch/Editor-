@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06060B"/>
+      <stop offset="100%" stop-color="#0B0F21"/>
+    </linearGradient>
+    <radialGradient id="cg1" cx="0.5" cy="0.32" r="0.65">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cg2" cx="0.8" cy="0.72" r="0.58">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="reel1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B237A"/>
+      <stop offset="100%" stop-color="#0B1126"/>
+    </linearGradient>
+    <linearGradient id="reel2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="55%" stop-color="#5B21B6"/>
+      <stop offset="100%" stop-color="#090B16"/>
+    </linearGradient>
+    <linearGradient id="reel3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#0B0C18"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#cbg)"/>
+  <rect width="800" height="600" fill="url(#cg1)"/>
+  <rect width="800" height="600" fill="url(#cg2)"/>
+  <!-- Left 9:16 frame -->
+  <g transform="translate(88, 128) rotate(-4)">
+    <rect width="184" height="330" rx="22" fill="url(#reel1)" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.5"/>
+    <circle cx="92" cy="144" r="28" fill="#05060C" fill-opacity="0.45" stroke="#ffffff" stroke-opacity="0.35"/>
+    <path d="M85 132L106 144L85 156V132Z" fill="#ffffff" fill-opacity="0.9"/>
+    <rect x="22" y="254" width="124" height="10" rx="5" fill="#ffffff" fill-opacity="0.72"/>
+    <rect x="22" y="274" width="84" height="8" rx="4" fill="#ffffff" fill-opacity="0.3"/>
+    <rect x="22" y="298" width="140" height="4" rx="2" fill="#ffffff" fill-opacity="0.2"/>
+    <rect x="22" y="298" width="90" height="4" rx="2" fill="#8B5CF6"/>
+  </g>
+  <!-- Right 9:16 frame -->
+  <g transform="translate(528, 118) rotate(4)">
+    <rect width="184" height="330" rx="22" fill="url(#reel3)" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.5"/>
+    <circle cx="92" cy="144" r="28" fill="#05060C" fill-opacity="0.45" stroke="#ffffff" stroke-opacity="0.35"/>
+    <path d="M85 132L106 144L85 156V132Z" fill="#ffffff" fill-opacity="0.9"/>
+    <rect x="22" y="254" width="112" height="10" rx="5" fill="#ffffff" fill-opacity="0.72"/>
+    <rect x="22" y="274" width="96" height="8" rx="4" fill="#ffffff" fill-opacity="0.3"/>
+    <rect x="22" y="298" width="140" height="4" rx="2" fill="#ffffff" fill-opacity="0.2"/>
+    <rect x="22" y="298" width="64" height="4" rx="2" fill="#3B82F6"/>
+  </g>
+  <!-- Center featured 9:16 frame -->
+  <g transform="translate(292, 68)">
+    <rect width="216" height="398" rx="26" fill="url(#reel2)" stroke="#ffffff" stroke-opacity="0.28" stroke-width="2"/>
+    <rect x="22" y="24" width="172" height="4" rx="2" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="22" y="24" width="118" height="4" rx="2" fill="#F4F4F8"/>
+    <circle cx="108" cy="176" r="38" fill="#06070F" fill-opacity="0.52" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.5"/>
+    <path d="M98 158L128 176L98 194V158Z" fill="#FFFFFF"/>
+    <rect x="28" y="304" width="144" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.9"/>
+    <rect x="28" y="328" width="108" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.45"/>
+    <rect x="28" y="352" width="160" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.2"/>
+    <rect x="28" y="352" width="122" height="5" rx="2.5" fill="#60A5FA"/>
+  </g>
+  <!-- engagement metrics strip below -->
+  <rect x="220" y="502" width="360" height="44" rx="14" fill="#0B0E1B" stroke="#ffffff" stroke-opacity="0.1"/>
+  <rect x="254" y="519" width="70" height="10" rx="5" fill="#A78BFA" fill-opacity="0.75"/>
+  <rect x="366" y="519" width="68" height="10" rx="5" fill="#60A5FA" fill-opacity="0.75"/>
+  <rect x="476" y="519" width="72" height="10" rx="5" fill="#ffffff" fill-opacity="0.45"/>
+</svg>

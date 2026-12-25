@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edvora — Create. Edit. Develop.</title>
+    <meta
+      name="description"
+      content="Edvora is a creative brand specializing in content creation, professional video editing, web development, and app development."
+    />
+    <meta property="og:title" content="Edvora — Create. Edit. Develop." />
+    <meta
+      property="og:description"
+      content="Portfolio of Edvora — Content Creator, Video Editor & Developer crafting cinematic visuals and modern digital products."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#050507" />
+
+    <!-- Favicon (relative path for GitHub Pages) -->
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+
+    <!-- Modern Typography (gracefully falls back to system fonts offline) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Relative stylesheet path for direct GitHub Pages deployment -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Persistent Ambient Animated Background (compositor-only transforms) -->
+    <div class="ambient-bg" aria-hidden="true">
+      <span class="aurora aurora-purple"></span>
+      <span class="aurora aurora-blue"></span>
+      <span class="ambient-grid"></span>
+    </div>
+
+    <!-- Top Navigation Bar (3-zone contract) -->
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <!-- Zone 1: Brand Wordmark -->
+        <a href="#top" class="brand-wordmark" aria-label="Edvora Home">Edvora</a>
+
+        <!-- Zone 2: Clean Single-Line Nav Links -->
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <!-- Zone 3: Single Primary Action + Mobile Menu Trigger -->
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary btn-sm header-cta">Start a Project</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Responsive Mobile Drawer -->
+      <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation" hidden>
+        <div class="container mobile-drawer-inner">
+          <a href="#about" class="mobile-nav-link">About</a>
+          <a href="#skills" class="mobile-nav-link">Skills</a>
+          <a href="#projects" class="mobile-nav-link">Projects</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+          <a href="#contact" class="btn btn-primary mobile-drawer-cta">Start a Project</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- 1. Hero Section -->
+      <section class="hero" id="top">
+        <div class="container hero-container">
+          <div class="hero-split">
+            <div class="hero-content">
+              <p class="hero-kicker">
+                Content Creator <span aria-hidden="true">·</span> Video Editor
+                <span aria-hidden="true">·</span> Developer
+              </p>
+
+              <h1 class="hero-title">
+                <span class="hero-brand">Edvora</span>
+                <span class="hero-tagline">
+                  Create. Edit. <span class="gradient-text">Develop.</span>
+                </span>
+              </h1>
+
+              <p class="hero-lead">
+                Turning bold ideas into cinematic visuals, high-retention video stories,
+                and fast, refined web and mobile experiences engineered from concept to launch.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                  View My Work
+                  <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+                    <path
+                      d="M4.17 10h11.66M10.83 5l5 5-5 5"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+              </div>
+            </div>
+
+            <div class="hero-media-col">
+              <figure class="hero-frame glass-panel" id="heroFrame">
+                <div class="hero-frame-media img-fallback">
+                  <img
+                    src="./assets/images/hero-studio.jpg"
+                    alt="Edvora dark creative workstation displaying violet and blue color-grading waveforms beside a cinema lens"
+                    width="1280"
+                    height="720"
+                    loading="eager"
+                    decoding="async"
+                  />
+                  <div class="hero-media-scrim" aria-hidden="true"></div>
+                </div>
+                <figcaption class="hero-frame-caption">
+                  <span>Visual Direction</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Post-Production</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Software Craft</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Full-width 4-Column Metric Strip (editable placeholders) -->
+          <div class="hero-metrics" aria-label="Selected highlights">
+            <div class="metric-item">
+              <span class="metric-value">120+</span>
+              <span class="metric-label">Video Edits Delivered</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">40+</span>
+              <span class="metric-label">Web &amp; App Builds</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">10M+</span>
+              <span class="metric-label">Content Views Reached</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">5+</span>
+              <span class="metric-label">Years Creating</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subtle Editorial Marquee Divider -->
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>Create</span><span class="sep">·</span>
+            <span>Edit</span><span class="sep">·</span>
+            <span>Develop</span><span class="sep">·</span>
+            <span>Motion Design</span><span class="sep">·</span>
+            <span>Visual Storytelling</span><span class="sep">·</span>
+            <span>Frontend Engineering</span><span class="sep">·</span>
+            <span>Mobile Apps</span><span class="sep">·</span>
+            <span>Create</span><span class="sep">·</span>
+            <span>Edit</span><span class="sep">·</span>
+            <span>Develop</span><span class="sep">·</span>
+            <span>Motion Design</span><span class="sep">·</span>
+            <span>Visual Storytelling</span><span class="sep">·</span>
+            <span>Frontend Engineering</span><span class="sep">·</span>
+            <span>Mobile Apps</span><span class="sep">·</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About Me Section -->
+      <section class="section about-section" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-media-wrap reveal">
+              <div class="about-frame glass-panel img-fallback">
+                <img
+                  src="./assets/images/about-workspace.jpg"
+                  alt="Creative editor and developer working at a dual-monitor studio desk under indigo and blue lighting"
+                  width="960"
+                  height="720"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <p class="media-caption">
+                Edvora Studio <span aria-hidden="true">·</span> Bridging filmmaking and engineering
+              </p>
+            </div>
+
+            <div class="about-content reveal">
+              <p class="section-kicker">About Edvora</p>
+              <h2 class="section-title">Where creative storytelling meets clean engineering.</h2>
+
+              <p class="body-text">
+                Edvora is a multidisciplinary creative brand built around a simple belief:
+                the strongest digital work unites compelling visuals with seamless technology.
+                From pacing a high-retention video timeline to architecting responsive web
+                platforms and intuitive mobile apps, every frame and line of code is crafted
+                with purpose.
+              </p>
+
+              <p class="body-text">
+                Whether helping creators elevate their visual identity, editing cinematic
+                brand stories, or shipping fast software products for modern audiences, Edvora
+                handles the full journey — turning raw concepts into polished work people
+                remember and enjoy using.
+              </p>
+
+              <div class="workflow-list">
+                <div class="workflow-item">
+                  <span class="workflow-index">01.</span>
+                  <div>
+                    <h3 class="workflow-heading">Concept &amp; Direction</h3>
+                    <p class="workflow-desc">
+                      Shaping clear narrative hooks, visual systems, and product architecture before production begins.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="workflow-item">
+                  <span class="workflow-index">02.</span>
+                  <div>
+                    <h3 class="workflow-heading">Edit &amp; Motion Craft</h3>
+                    <p class="workflow-desc">
+                      Precision rhythm, color grading, sound design, and sleek transitions tailored to hold viewer attention.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="workflow-item">
+                  <span class="workflow-index">03.</span>
+                  <div>
+                    <h3 class="workflow-heading">Develop &amp; Launch</h3>
+                    <p class="workflow-desc">
+                      Clean, responsive codebases built for speed, reliability, and effortless use across every screen size.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Skills Section -->
+      <section class="section skills-section" id="skills">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Core Capabilities</p>
+            <h2 class="section-title">Four disciplines, one cohesive creative standard.</h2>
+            <p class="section-subtitle">
+              Practical expertise spanning audience-focused content, cinematic post-production,
+              and modern software engineering.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <!-- Skill 1: Content Creation -->
+            <article class="skill-card glass-panel reveal" data-spotlight>
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                  <path
+                    d="M4 7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V7Z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <path
+                    d="m16 10 4.2-2.8A1 1 0 0 1 21.7 8v8a1 1 0 0 1-1.5.8L16 14v-4Z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="skill-title">Content Creation</h3>
+              <p class="skill-desc">
+                Strategy-driven digital storytelling crafted to spark engagement across YouTube,
+                short-form feeds, and brand channels.
+              </p>
+              <ul class="skill-points">
+                <li>Scripting, hooks &amp; creative direction</li>
+                <li>High-impact short-form &amp; long-form series</li>
+                <li>Visual framing, lighting &amp; thumbnail design</li>
+              </ul>
+              <p class="skill-meta">
+                YouTube <span aria-hidden="true">·</span> Reels <span aria-hidden="true">·</span> Shorts <span aria-hidden="true">·</span> Brand Story
+              </p>
+            </article>
+
+            <!-- Skill 2: Professional Video Editing -->
+            <article class="skill-card glass-panel reveal" data-spotlight>
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                  <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.6" />
+                  <path d="m10 9.5 4.8 2.5L10 14.5v-5Z" fill="currentColor" />
+                  <path d="M7 19v2M17 19v2M3 9h2M19 9h2M3 15h2M19 15h2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3 class="skill-title">Professional Video Editing</h3>
+              <p class="skill-desc">
+                Rhythmic editing, motion graphics, and cinematic grading that turn raw footage
+                into polished films and scroll-stopping edits.
+              </p>
+              <ul class="skill-points">
+                <li>Dynamic pacing, sound design &amp; speed ramps</li>
+                <li>Color correction &amp; mood-driven LUT grading</li>
+                <li>Custom titles, motion graphics &amp; VFX polish</li>
+              </ul>
+              <p class="skill-meta">
+                Premiere Pro <span aria-hidden="true">·</span> After Effects <span aria-hidden="true">·</span> DaVinci Resolve
+              </p>
+            </article>
+
+            <!-- Skill 3: Web Development -->
+            <article class="skill-card glass-panel reveal" data-spotlight>
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                  <path
+                    d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="skill-title">Web Development</h3>
+              <p class="skill-desc">
+                Fast, responsive, and accessible websites engineered with clean architecture,
+                smooth interactions, and modern dark-first aesthetics.
+              </p>
+              <ul class="skill-points">
+                <li>Responsive layouts for mobile, tablet &amp; desktop</li>
+                <li>Interactive UI engineering &amp; micro-animations</li>
+                <li>Performance tuning &amp; SEO-ready structure</li>
+              </ul>
+              <p class="skill-meta">
+                HTML5 <span aria-hidden="true">·</span> CSS3 <span aria-hidden="true">·</span> JavaScript <span aria-hidden="true">·</span> UI Systems
+              </p>
+            </article>
+
+            <!-- Skill 4: App Development -->
+            <article class="skill-card glass-panel reveal" data-spotlight>
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                  <rect x="6.5" y="2.8" width="11" height="18.4" rx="2.5" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M10.5 18.2h3M10 6.5h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3 class="skill-title">App Development</h3>
+              <p class="skill-desc">
+                Thoughtful mobile applications designed for clarity, smooth touch feedback,
+                and dependable performance in everyday workflows.
+              </p>
+              <ul class="skill-points">
+                <li>Mobile-first interface &amp; interaction design</li>
+                <li>Cross-platform architecture &amp; state management</li>
+                <li>Offline-friendly utilities &amp; creator tools</li>
+              </ul>
+              <p class="skill-meta">
+                Android <span aria-hidden="true">·</span> iOS <span aria-hidden="true">·</span> Cross-Platform <span aria-hidden="true">·</span> Prototypes
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Portfolio Projects Section -->
+      <section class="section projects-section" id="projects">
+        <div class="container">
+          <div class="section-header projects-header reveal">
+            <div>
+              <p class="section-kicker">Selected Work</p>
+              <h2 class="section-title">Featured Projects</h2>
+              <p class="section-subtitle">
+                Explore sample work across all four disciplines. Swap in your real thumbnails,
+                titles, and links directly inside <code>script.js</code>.
+              </p>
+            </div>
+          </div>
+
+          <!-- Interactive Category Filter Tabs -->
+          <div
+            class="filter-bar"
+            role="tablist"
+            aria-label="Filter projects by category"
+            id="projectFilters"
+          >
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+              All Projects
+            </button>
+            <button type="button" class="filter-btn" data-filter="video-editing" role="tab" aria-selected="false">
+              Video Editing
+            </button>
+            <button type="button" class="filter-btn" data-filter="web-development" role="tab" aria-selected="false">
+              Web Development
+            </button>
+            <button type="button" class="filter-btn" data-filter="app-development" role="tab" aria-selected="false">
+              App Development
+            </button>
+            <button type="button" class="filter-btn" data-filter="content-creation" role="tab" aria-selected="false">
+              Content Creation
+            </button>
+          </div>
+
+          <!-- Project Grid (rendered from editable PROJECTS_DATA array in script.js) -->
+          <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
+
+          <noscript>
+            <p class="noscript-note">
+              Enable JavaScript to filter projects and open interactive previews.
+            </p>
+          </noscript>
+        </div>
+      </section>
+
+      <!-- 5. Contact Section -->
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <p class="section-kicker">Get In Touch</p>
+              <h2 class="section-title">Let's build something worth watching.</h2>
+              <p class="body-text">
+                Available for video editing collaborations, content partnerships, custom
+                websites, and app projects. Reach out directly through your favorite platform
+                or compose a quick project brief.
+              </p>
+
+              <!-- Editable Social Links (sync with SOCIAL_LINKS in script.js) -->
+              <div class="social-grid" aria-label="Direct contact and social links">
+                <a
+                  href="https://instagram.com/yourhandle"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-card glass-panel"
+                  data-social="instagram"
+                >
+                  <div class="social-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                      <rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.6" />
+                      <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6" />
+                      <circle cx="17.2" cy="6.8" r="1" fill="currentColor" />
+                    </svg>
+                  </div>
+                  <div class="social-copy">
+                    <span class="social-label">Instagram</span>
+                    <span class="social-handle">@edvora.studio</span>
+                  </div>
+                  <span class="social-arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <a
+                  href="https://youtube.com/@yourchannel"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-card glass-panel"
+                  data-social="youtube"
+                >
+                  <div class="social-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                      <rect x="2.8" y="5.5" width="18.4" height="13" rx="4" stroke="currentColor" stroke-width="1.6" />
+                      <path d="m10 9.4 4.8 2.6-4.8 2.6V9.4Z" fill="currentColor" />
+                    </svg>
+                  </div>
+                  <div class="social-copy">
+                    <span class="social-label">YouTube</span>
+                    <span class="social-handle">@EdvoraCreates</span>
+                  </div>
+                  <span class="social-arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <a
+                  href="https://github.com/yourusername"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-card glass-panel"
+                  data-social="github"
+                >
+                  <div class="social-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                      <path
+                        d="M9 19c-4.5 1.4-4.5-2.3-6-2.8m12 5.6v-3.5a3 3 0 0 0-.9-2.3c2.9-.3 5.9-1.4 5.9-6.4a5 5 0 0 0-1.3-3.5 4.7 4.7 0 0 0-.1-3.4s-1.1-.3-3.5 1.3a12.1 12.1 0 0 0-6.2 0C6.5 2.4 5.4 2.7 5.4 2.7a4.7 4.7 0 0 0-.1 3.4A5 5 0 0 0 4 9.6c0 5 3 6.1 5.9 6.4a3 3 0 0 0-.9 2.3v3.5"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  <div class="social-copy">
+                    <span class="social-label">GitHub</span>
+                    <span class="social-handle">github.com/edvora</span>
+                  </div>
+                  <span class="social-arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <div class="social-card glass-panel social-card-email">
+                  <a
+                    href="mailto:hello@edvora.studio"
+                    class="email-link-area"
+                    data-social="email"
+                  >
+                    <div class="social-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                        <rect x="3" y="5.5" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.6" />
+                        <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </div>
+                    <div class="social-copy">
+                      <span class="social-label">Email</span>
+                      <span class="social-handle" id="emailAddressText">hello@edvora.studio</span>
+                    </div>
+                  </a>
+                  <button
+                    type="button"
+                    class="copy-email-btn"
+                    id="copyEmailBtn"
+                    aria-label="Copy email address"
+                    title="Copy email"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pure Client-Side Project Inquiry Composer (No Backend Required) -->
+            <div class="contact-form-wrap glass-panel reveal">
+              <h3 class="form-title">Start a Conversation</h3>
+              <p class="form-subtitle">
+                Fill in your details to launch a pre-filled email draft or copy your brief.
+              </p>
+
+              <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="senderName">Your Name</label>
+                    <input
+                      id="senderName"
+                      name="name"
+                      type="text"
+                      placeholder="Alex Rivera"
+                      autocomplete="name"
+                      required
+                    />
+                  </div>
+                  <div class="form-field">
+                    <label for="senderEmail">Email Address</label>
+                    <input
+                      id="senderEmail"
+                      name="email"
+                      type="email"
+                      placeholder="you@example.com"
+                      autocomplete="email"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="projectType">Project Focus</label>
+                  <select id="projectType" name="projectType">
+                    <option value="Video Editing">Video Editing</option>
+                    <option value="Content Creation">Content Creation</option>
+                    <option value="Web Development">Web Development</option>
+                    <option value="App Development">App Development</option>
+                    <option value="Full Creative Package">Full Creative Package</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="projectMessage">Project Details</label>
+                  <textarea
+                    id="projectMessage"
+                    name="message"
+                    rows="4"
+                    placeholder="Share a quick overview, timeline, or goals..."
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">
+                    Send via Email
+                    <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+                      <path
+                        d="M17.5 2.5 9.17 10.83M17.5 2.5l-5.42 15-2.91-6.67L2.5 7.92l15-5.42Z"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </button>
+                  <button type="button" class="btn btn-secondary" id="copyBriefBtn">
+                    Copy Message
+                  </button>
+                </div>
+
+                <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="#top" class="brand-wordmark footer-logo">Edvora</a>
+          <p class="footer-tagline">Create. Edit. Develop.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <a href="./404.html">404 Page</a>
+        </nav>
+
+        <div class="footer-right">
+          <p class="footer-copy">© <span id="currentYear">2026</span> Edvora</p>
+          <a href="#top" class="back-to-top" aria-label="Back to top">
+            Top ↑
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Interactive Project Preview Modal -->
+    <div
+      class="modal-backdrop"
+      id="projectModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      hidden
+    >
+      <div class="modal-dialog glass-panel">
+        <div class="modal-topbar">
+          <span class="modal-meta-top" id="modalMetaTop">Category · Year</span>
+          <button
+            type="button"
+            class="modal-close"
+            id="modalClose"
+            aria-label="Close project preview"
+          >
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+              <path
+                d="M5 5l10 10M15 5 5 15"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-media img-fallback">
+          <img id="modalImage" src="./assets/projects/video-night-drive.jpg" alt="" />
+        </div>
+
+        <div class="modal-body">
+          <h3 class="modal-title" id="modalTitle">Project Title</h3>
+          <p class="modal-desc" id="modalDescription">Project description appears here.</p>
+
+          <div class="modal-details-grid">
+            <div class="modal-detail">
+              <span class="detail-label">Role</span>
+              <span class="detail-value" id="modalRole">—</span>
+            </div>
+            <div class="modal-detail">
+              <span class="detail-label">Tools &amp; Stack</span>
+              <span class="detail-value" id="modalTools">—</span>
+            </div>
+            <div class="modal-detail">
+              <span class="detail-label">Deliverable</span>
+              <span class="detail-value" id="modalDeliverable">—</span>
+            </div>
+          </div>
+
+          <div class="modal-footer-actions">
+            <div class="modal-links">
+              <a
+                id="modalPrimaryLink"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                Open Project
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a
+                id="modalSecondaryLink"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                Source / Details
+              </a>
+            </div>
+
+            <div class="modal-nav-btns">
+              <button type="button" class="btn-icon" id="modalPrev" aria-label="Previous project">
+                ←
+              </button>
+              <button type="button" class="btn-icon" id="modalNext" aria-label="Next project">
+                →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtle Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- Relative script path for direct GitHub Pages deployment -->
+    <script src="./script.js" defer></script>
+  </body>
+</html>

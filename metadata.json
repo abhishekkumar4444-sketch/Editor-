@@ -1,0 +1,6 @@
+{
+  "name": "Edvora Portfolio",
+  "description": "Personal portfolio website for Edvora — Content Creator, Video Editor & Developer. Built with pure HTML, CSS, and Vanilla JavaScript for GitHub Pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
